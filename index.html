@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel= "stylesheet" href= "style.css">
+    <title>Exercise 7 - Final Project</title>
+</head>
+<header>
+    <h1>Final Project</h1>
+</header>
+<body>
+    <h1>Body Mass Calculator</h1>
+    <p>Unsure about your BMI? Use this caclculator below!</p>
+
+    <form id="bmiForm">
+        <label for="feet">Feet </label><input type="number" id="feet" step="1" min="0" max="8" required>
+        <label for="inches">Inches </label><input type="number" id="inches" step="0.01" min="0" max="12" required>
+        <br><br>
+        <label for="lbs">Weight (lbs) </label><input type="number" id="weight" step="0.1" min="0" max="1400" required>
+        <button type="button" id="starter">Calculate!</button>
+        
+        <h1 id="finalresults"></h1>
+        <img width="360" id="image" style="visibility:hidden"> 
+    </form>
+
+    <script src="main.js"></script>
+</body>
+</html>
